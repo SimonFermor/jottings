@@ -6,11 +6,11 @@ tags: ["restaurants", "indian"]
 ---
 ## Ityhaas Indian Story
 
-[Ityhaas.com](https://www.ityhaas.com/) Location: [3809 Marketplace Drive, Rochester MN 55901](https://maps.app.goo.gl/hPH1hMnfit72Q7uj6)
+Website: [Ityhaas.com](https://www.ityhaas.com/) Location: [3809 Marketplace Drive, Rochester MN 55901](https://maps.app.goo.gl/hPH1hMnfit72Q7uj6)
 
 Recommended dishes:
 
 - Aloo Tikki
-- Dal Makhani
-- Bangan Bhartha
-- Mattar Paneer
+- Dal Makhani (black lentil dal)
+- Bangan Bhartha (eggplant, onion, tomatoes)
+- Mattar Paneer (peas, onion, tomatoes, cheese)

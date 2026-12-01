@@ -1,5 +1,5 @@
 ---
-title: 'New Scientist'
+title: 'New Scientist (November 7, 2026)'
 description: 'New Scientist'
 pubDate: 'November 7 2026'
 tags: ["new-scientist"]
