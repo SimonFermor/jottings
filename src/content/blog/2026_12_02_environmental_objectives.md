@@ -66,7 +66,7 @@ A book by Thich Nhat Hanh, _The World We Have_ includes a list of steps we can t
 
 **Water Use**
 
-- Reduce use of hot water by percent
+- Reduce use of hot water by _ percent
 - Take only short, warm showers
 - Install a solar water heating unit
 - Re-use gray water
