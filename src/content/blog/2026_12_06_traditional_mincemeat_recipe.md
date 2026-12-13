@@ -3,6 +3,8 @@ title: 'Traditional Mincemeat Recipe'
 description: 'Traditional Mincemeat Recipe'
 pubDate: 'December 7 2026'
 tags: ["recipes", "mincemeat"]
+heroImage: '../../assets/2026_12_07_mincemeat.jpg'
+myImage: '../../assets/2026_12_07_mincemeat.jpg'
 ---
 The recipe my mum used in my childhood.  Now, where can I find a hand mincer?
 
