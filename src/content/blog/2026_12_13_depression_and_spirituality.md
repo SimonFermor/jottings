@@ -7,11 +7,13 @@ tags: ["depression", "spirituality", "zen-buddhism"]
 
 Low mood?  Lack of purpose?  Searching for meaning?  Depressed?
 
-Maybe the answer is to become more spiritual.  It appears that research has shown that humans have are predisposed to spirituality and that there is a link with depression.
+Maybe the answer is to become more spiritual.  It appears that research has shown that humans are predisposed to spirituality and that there is a link with depression.  Does exploring spirituality help as a treatment for depression?
 
 I enjoyed listening to an [episode](https://www.oneyoufeed.net/what-a-low-mood-can-tell-us/) of the The One You Feed podcast, an interview of Lisa Miller by Eric Zimmer.
 
-Publishers blurb of [The Awakened Brain](https://bookshop.org/a/86366/9781984855626):
+I'm going to read [The Awakened Brain](https://bookshop.org/a/86366/9781984855626) by Lisa Miller.
+
+Publishers blurb:
 
 _This book reveals that humans are universally equipped with a capacity for spirituality, and that our brains become more resilient and robust as a result. It combines cutting-edge science with on-the-ground applications, illuminating the science of spirituality and how to engage it in our lives._
 
