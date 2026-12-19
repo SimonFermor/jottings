@@ -4,9 +4,9 @@ description: 'Christmas Cake - New Recipe'
 pubDate: 'December 17 2026'
 tags: ["recipes", "christmas", "cake"]
 ---
-Modified recipe for this year, using additional ingredients from recipes by Delia Smith, Mary Berry and BBC Good Food.
+A modified recipe for this year, using additional ingredients from recipes by Delia Smith, Mary Berry and BBC Good Food.
 
-This is based on the recipe that Mum always made, at least ever since she first got an AGA about 1972.
+This is based on the recipe that Mum always made, at least ever since she first got an AGA in about 1972.  Also, converting to metric and some small changes to the method.  Aiming for the best christmas cake ever!
 
 Mark: _I put royal icing on top made from 3 large egg whites and 500g icing sugar (beat eggs a lot and then add icing sugar until it is so thick the whizzer almost but not quite gives up), and do not include anything like glycerine that keeps it from going rock solid and crispy in a day or two._
 

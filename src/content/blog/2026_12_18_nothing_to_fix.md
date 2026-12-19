@@ -7,7 +7,7 @@ tags: ["self-improvement", "zen"]
 
 Do we always need to find a way to improve ourselves?
 
-Do need resolutions each year to beat ourselves over the head?
+Do we need to make resolutions each year to beat ourselves over the head?
 
 Can we accept ourselves as we are?
 
