@@ -12,6 +12,8 @@ I've been experimenting with EFT for a while, sticking to some standard word exa
 
 Emotional Freedom Tapping: https://eftinternational.org/
 
+Joan Kaylor, What is EFT Tapping: https://joankaylor.com/what-is-eft-tapping/
+
 Robin - Tapping the Mighty Mind: https://www.youtube.com/@Robin1444Robin1444
 
 Tapping Solution YouTube channel: https://www.youtube.com/@TheTappingSolutionChannel

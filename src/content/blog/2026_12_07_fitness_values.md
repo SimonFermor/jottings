@@ -4,7 +4,7 @@ description: 'Fitness Values'
 pubDate: 'December 8 2026'
 tags: ["fitness", "philosophy", "values"]
 ---
-I occasionally listen to the Get-Fit Guy podcast and almost always find it interesting and useful.  This morning I listened to the episode _Escaping the "metrics trap" in fitness_
+I occasionally listen to the Get-Fit Guy [podcast](https://shows.acast.com/get-fit-guy) and almost always find it interesting and useful.  This morning I listened to the episode [_Escaping the "metrics trap" in fitness_](https://shows.acast.com/get-fit-guy/episodes/escaping-the-metrics-trap-in-fitness-reissue)
 
 The first half of the podcast gave a philosophical overview of morals and ethics and the role of values.  I've not listened to the podcast for a while and this was not what I was expecting.  Nonetheless, a good overview and useful for the second half which covered fitness values.
 

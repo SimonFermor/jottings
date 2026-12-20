@@ -3,6 +3,8 @@ title: 'Christmas Cake - New Recipe'
 description: 'Christmas Cake - New Recipe'
 pubDate: 'December 17 2026'
 tags: ["recipes", "christmas", "cake"]
+heroImage: '../../assets/2026_12_17_christmas_cake.jpg'
+myImage: '../../assets/2026_12_17_christmas_cake.jpg'
 ---
 A modified recipe for this year, using additional ingredients from recipes by Delia Smith, Mary Berry and BBC Good Food.
 
