@@ -100,6 +100,7 @@ tags: ["packing-list", "travel"]
 - Book for re-reading / reflections
 - Card game rules
 - Index cards
+- Kindle
 - Pack of cards
 - Paper
 - Pencils
